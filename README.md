@@ -300,6 +300,7 @@ python musigen.py --prompt "middle eastern with oud" --duration 40 --output midd
 ### 🥇 **For Best Experience: `musigen_seamless.py`**
 ```bash
 python musigen_seamless.py --prompt "Japanese city pop" --duration 20
+python musigen_buffered_realtime.py --prompt "Smooth jazz" --min-buffer 3 --max-buffer 6 --duration 600
 ```
 - ✅ **No gaps** between chunks
 - ✅ **Real-time** generation and playback
@@ -479,64 +480,3 @@ python musigen_endless.py "ambient" --minutes 0.5
 # Test 6: Evolving music (5 sessions)
 python musigen_infinite.py --prompt "electronic" --mode evolving --max-sessions 5
 ```
-
-## 📝 Tips for Best Results
-
-1. **Be specific with prompts**: "smooth jazz with piano" vs "jazz"
-2. **Match BPM to genre**: 120 for rock, 140 for dance, 80 for ambient
-3. **Use buffered mode** for presentations or recording
-4. **Use real-time mode** for experimentation and live sessions
-5. **Adjust temperature** based on desired creativity level
-6. **Save good generations** with `--save` option
-
-## 🎪 Creative Ideas
-
-### Music Production Workflow
-```bash
-# Generate base track
-python musigen.py --prompt "minimal techno foundation" --duration 120 --output base.wav
-
-# Create atmospheric layer
-python musigen.py --prompt "atmospheric ambient pad" --bpm 120 --duration 120 --output atmosphere.wav
-
-# Add percussion elements
-python musigen.py --prompt "electronic percussion" --bpm 120 --duration 120 --output drums.wav
-```
-
-### Live Performance
-```bash
-# Set 1: Ambient opening
-python musigen_live_pygame.py --prompt "peaceful ambient intro" --duration 60 --realtime
-
-# Set 2: Build energy
-python musigen_live_pygame.py --prompt "progressive electronic" --bpm 110 --duration 60 --realtime
-
-# Set 3: Peak energy
-python musigen_live_pygame.py --prompt "high energy dance" --bpm 130 --duration 60 --realtime
-```
-
-### Study/Work Sessions
-```bash
-# Focus music (2 hours)
-python musigen.py --prompt "minimal ambient for focus" --duration 7200 --output focus_session.wav
-
-# Creative work
-python musigen_live_pygame.py --prompt "inspiring ambient electronic" --duration 3600 --save creative.wav
-```
-
-## 🔬 Experimental Features
-
-- **Real-time streaming**: Immediate audio playback
-- **Multiple audio chunks**: Parallel processing
-- **Dynamic prompting**: Change style mid-generation (coming soon)
-- **Live controls**: Real-time BPM/temperature adjustment (coming soon)
-
-## 📄 License
-
-This project uses Google's Gemini API. Please review Google's terms of service and usage policies. Generated music includes watermarking for responsible AI usage.
-
----
-
-**🎵 Happy Music Making! 🎵**
-
-*Generate infinite musical possibilities with the power of AI!*
